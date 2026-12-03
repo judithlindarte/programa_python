@@ -1,0 +1,53 @@
+
+# Nombre: Judith Lindarte
+# Grupo: 213022_417
+# Programa: Ingeniería de Sistemas
+# Centro: Zona Centro Oriente (ZCORI)
+# Universidad: Universidad Nacional Abierta y a Distancia (UNAD)
+
+
+# Problema 5: Calculo y clasificacion de horas laborales
+
+# Funcion para calcular las horas semanales
+def calcular_horas(horas):
+    return sum(horas)
+
+
+# Funcion para clasificar la jornada laboral
+def clasificar_jornada(total_horas):
+    if total_horas > 40:
+        return "Sobretiempo"
+    else:
+        return "Horario estandar"
+
+
+# Funcion principal
+def main():
+
+    # Matriz con los recursos y sus horas trabajadas
+    recursos = [
+        ["Ana", [8, 8, 8, 8, 8]],
+        ["Luis", [9, 9, 9, 9, 9]],
+        ["Maria", [8, 8, 8, 8, 8]],
+        ["Carlos", [7, 8, 8, 8, 9]]
+    ]
+
+    # Recorrer la matriz
+    for nombre, horas in recursos:
+
+        # Calcular el total de horas
+        total_horas = calcular_horas(horas)
+
+        # Clasificar la jornada
+        clasificacion = clasificar_jornada(total_horas)
+
+        # Mostrar los resultados
+        print("Recurso:", nombre)
+        print("Total de horas semanales:", total_horas)
+        print("Clasificacion:", clasificacion)
+        print("------------------------------")
+
+
+# Ejecutar el programa
+if __name__ == "__main__":
+    main()
